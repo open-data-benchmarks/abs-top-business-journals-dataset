@@ -1,0 +1,286 @@
+{
+  "repo": "abs-top-business-journals-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "abs_top_business_journals_dataset.parquet",
+      "rows": 1383650,
+      "bytes": 62059005,
+      "columns": [
+        {
+          "column": "领域",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "文章数",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "文件夹",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publication_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publication_year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "journal",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publisher",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "field_zh",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "stars",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ajg_2024",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "authors",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "doi",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "article_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "volume",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "issue",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pages",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column20",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column21",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column22",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column23",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column24",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column25",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column26",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column27",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column28",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column29",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column30",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column31",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column32",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column33",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column34",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column35",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column36",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column37",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publication_date,publication_year,journal,publisher,field_zh,stars,ajg_2024,title,authors,author_count,doi,article_url,volume,issue,pages",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column01",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column02",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column03",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column04",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column05",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column06",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column07",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column08",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column09",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column10",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "期刊",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "星级",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "AJG2024",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "期刊数",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "五星_4star",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "四星",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "field",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "issn",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "homepage",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "works_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ajg_2021",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ajg_2018",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
